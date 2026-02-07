@@ -1,0 +1,1 @@
+Here, I use the library in Python is pandas for data cleaning. So, data cleaning is the first step. Here, data cleaning means involving into the data set and removing or correcting wrong data, or dropping the wrong data, or handling the missing values, like that. To handle the missing values, we use a statistical analysis. 
